@@ -1,0 +1,84 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0d001a;
+  color: #e0b3ff;
+  font-family: system-ui, sans-serif;
+  padding: 16px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card {
+  background: #1a0033;
+  border: 1px solid #ff00ff;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card.out {
+  opacity: 0.5;
+}
+
+.info { flex: 1; }
+
+.name {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.price {
+  color: #ff00ff;
+  margin-top: 4px;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.badge.yes {
+  background: #ff00ff33;
+  color: #ff00ff;
+  border: 1px solid #ff00ff;
+}
+
+.badge.no {
+  background: #ffffff11;
+  color: #888;
+  border: 1px solid #888;
+}
+
+button.buy {
+  margin-top: 8px;
+  background: #ff00ff;
+  color: #0d001a;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.buy:disabled {
+  background: #444;
+  color: #888;
+  cursor: not-allowed;
+}
